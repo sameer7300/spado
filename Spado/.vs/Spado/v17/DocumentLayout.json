@@ -1,0 +1,294 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\reliefanddevelopment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\reliefanddevelopment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\conflictresolution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\conflictresolution.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\wheelchairsswat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\wheelchairsswat.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\emergencyresponse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\emergencyresponse.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\research.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\research.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\empowering.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\empowering.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\landminesandexplosive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\landminesandexplosive.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\peacebuilding.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\peacebuilding.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\internationalaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\internationalaction.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\education.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\education.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\internationalcampaignlandmines.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\internationalcampaignlandmines.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\stopkiller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\stopkiller.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\views\\home\\armscontrol.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\views\\home\\armscontrol.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|c:\\users\\tech-hub systems\\onedrive\\desktop\\spado\\spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2B948E8D-DAAE-467C-B5A2-24E95AD9551A}|Spado\\Spado.csproj|solutionrelative:spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ReliefandDevelopment.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ReliefandDevelopment.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\ReliefandDevelopment.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ReliefandDevelopment.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\ReliefandDevelopment.cshtml",
+              "ViewState": "AQIAACEAAAAAAAAAAAAAACcAAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-27T11:53:02.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmergencyResponse.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\EmergencyResponse.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\EmergencyResponse.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\EmergencyResponse.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\EmergencyResponse.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAK4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-27T11:41:23.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ConflictResolution.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ConflictResolution.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\ConflictResolution.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ConflictResolution.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\ConflictResolution.cshtml",
+              "ViewState": "AQIAAJYAAAAAAAAAAAAAAH4AAAByAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-27T11:37:29.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Spado\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Spado\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAHwAAAAAAAAAAAA6wLAAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T05:56:04.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAB0BAAAAAAAAAAAtwDABAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-25T07:51:22.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WheelChairsSwat.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\WheelChairsSwat.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\WheelChairsSwat.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\WheelChairsSwat.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\WheelChairsSwat.cshtml",
+              "ViewState": "AQIAABkAAAAAahUdnar5vykAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-27T11:46:05.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Research.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Research.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\Research.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Research.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\Research.cshtml",
+              "ViewState": "AQIAAKcAAAAAAAAAAAAAAK0AAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Empowering.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Empowering.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\Empowering.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Empowering.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\Empowering.cshtml",
+              "ViewState": "AQIAAEYAAAAAAAAAAAAAAE0AAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LandminesandExplosive.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\LandminesandExplosive.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\LandminesandExplosive.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\LandminesandExplosive.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\LandminesandExplosive.cshtml",
+              "ViewState": "AQIAACcAAAAAAAAAAAAAADIAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-27T07:51:11.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Education.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Education.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\Education.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\Education.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\Education.cshtml",
+              "ViewState": "AQIAAEEAAAAAAAAAAAAAAF0AAABFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PeaceBuilding.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\PeaceBuilding.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\PeaceBuilding.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\PeaceBuilding.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\PeaceBuilding.cshtml",
+              "ViewState": "AQIAANIAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-22T12:08:29.486Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InternationalAction.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\InternationalAction.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\InternationalAction.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\InternationalAction.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\InternationalAction.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\About.cshtml",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAABYAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InternationalCampaignlandmines.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\InternationalCampaignlandmines.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\InternationalCampaignlandmines.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\InternationalCampaignlandmines.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\InternationalCampaignlandmines.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.282Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "StopKiller.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\StopKiller.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\StopKiller.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\StopKiller.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\StopKiller.cshtml",
+              "ViewState": "AQIAAFsBAAAAAAAAAAAgwMABAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ArmsControl.cshtml",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ArmsControl.cshtml",
+              "RelativeDocumentMoniker": "Spado\\Views\\Home\\ArmsControl.cshtml",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\Views\\Home\\ArmsControl.cshtml",
+              "RelativeToolTip": "Spado\\Views\\Home\\ArmsControl.cshtml",
+              "ViewState": "AQIAAKgAAAAAAAAAAAAcwLIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-20T05:56:04.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "plugins.min.css",
+              "DocumentMoniker": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css",
+              "RelativeDocumentMoniker": "Spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css",
+              "ToolTip": "C:\\Users\\Tech-Hub Systems\\OneDrive\\Desktop\\Spado\\Spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css",
+              "RelativeToolTip": "Spado\\wwwroot\\assets\\css\\plugins\\plugins.min.css",
+              "ViewState": "AQIAAPQLAAAAAAAAAAAUwA0MAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-11-20T05:56:04.36Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

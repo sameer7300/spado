@@ -1,0 +1,111 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}International Campaign to Ban Landmines - Sustainable Peace And Development Organization{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+  
+
+    <div class="pt-lg-5 pt-4 pb-lg-5 pb-4 infotechno-section-bg-01">
+        <div class="our-experience-wrapper">
+            <div class="container">
+                
+                <div class="row g-3">
+                   
+                
+                    <div class="col-12 ">
+                        <div class="bg-white shadow p-lg-5 p-4  rounded">
+                            <div class="h1-title position-relative wow fadeInLeft mb-4 mt-4">
+                                <h6 class="section-sub-title text-success mb-10 d-inline-block pe-3" style="background:#FFF">
+                                    <span class="">
+                                        Landmines and Explosive Remnants of War
+                                    </span>
+                                </h6>
+                            </div>
+                            <div class="row align-items-center posted">
+                                <div class="col-sm-3">
+                                    <div class="responsive-imgages75 mt-4">
+                                        <img src="{% static 'assets/images/land-mines.jpg' %}" class="img-cut1 img-fluid" />
+                                    </div>
+                                </div>  
+                                <div class="col-sm-9">
+                                    <b>Posted in</b>
+                                    <p>
+                                        <a href="#" class="text-success text-decoration-underline"> Campaigns,</a>
+                                        <a href="#" class="text-success text-decoration-underline">International Campaign To Ban Landmines, </a>
+                                        <a href="#" class="text-success text-decoration-underline"> Research & Analysis, </a>
+                                        <a href="#" class="text-success text-decoration-underline">Thematic Areas </a>
+                                        <br />
+                                        <b>Tagged</b>
+                                        <a href="#" class="text-success text-decoration-underline">Landmines and Explosive Remnants of War, </a>
+                                        <a href="#" class="text-success text-decoration-underline">Research, </a>
+                                        <a href="#" class="text-success text-decoration-underline">Research Projects, </a>
+                                        <a href="#" class="text-success text-decoration-underline">SPADO Research Projects </a>
+                                            
+                                    </p>
+                                    <div class="w-100 text-end">
+                                    <a href="{% url 'landmines_and_explosive' %}" class="ht-btn ht-btn-md text-end">Discover More</a>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                           
+                        </div>
+
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+ 
+</div>
+
+
+
+<section class=" footer-number pt-2 pb-2" style="background:#054d2f">
+    <div class="container">
+        <div class="row">
+        <div class="col-md-4">
+            
+        </div>
+            <div class="col-md-8">
+                <a href="tel:+923005311671" class="info-link me-4 float-start">
+                    <i  class="info-icon fa fa-phone"></i>
+                    <span  class="info-text"><strong>+92-51-2293658-9</strong></span>
+                </a>
+
+              
+
+                    <a  href="#" class="font-medium d-lg-inline-block  float-start"><i class="fa-solid fa-envelope"></i> info@spado.org.pk</a>
+                <ul class="list ht-social-networks d-xl-inline-block d-none solid-rounded-icon ps-sm-3 float-start">
+
+                    <li class="item">
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-twitter link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-facebook-f link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-instagram link-icon"></i>
+                        </a>
+                    </li>
+
+                </ul>
+               
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
+
+

@@ -1,0 +1,31 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}{{ post.title }} | {{ block.super }}{% endblock title %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+
+    <div class="blog-details-wrapper section-space--ptb_100">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 offset-lg-2">
+                    <div class="post-details-content">
+                        <div class="post-meta">
+                            <span class="post-date">{{ post.created_at|date:"d M Y" }}</span>
+                            <span class="post-author">By <a href="#">{{ post.author.get_full_name|default:post.author.username }}</a></span>
+                            <span class="post-category">In <a href="#">{{ post.category.name }}</a></span>
+                        </div>
+
+                        <div class="post-content mt-30">
+                            {{ post.content|safe }}
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock content %}

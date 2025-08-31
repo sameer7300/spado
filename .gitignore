@@ -1,0 +1,46 @@
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python build artifacts and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+venv/
+.venv/
+env/
+
+# Django specific
+*.log
+db.sqlite3
+/media/
+/staticfiles/
+
+# Environment files
+.env
+.env.*
+!/.env.example
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Archives and backups
+*.zip
+*.tar.gz
+*.rar
+Backup-30-Nov-24/
+httpdocsdownloadable/
+
+# Node.js (if not handled by frontend/.gitignore)
+/frontend/node_modules/
+/frontend/dist/
+/frontend/.env.local
+
+# Other
+deleteme.html

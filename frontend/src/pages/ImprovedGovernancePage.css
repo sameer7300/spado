@@ -1,0 +1,165 @@
+.governance-page {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.hero-section-governance {
+    position: relative;
+    height: 60vh;
+    background: url('/media/climate_change/gallery/1.png') no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-overlay-governance {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(45deg, rgba(0, 40, 85, 0.6), rgba(0, 77, 122, 0.6));
+}
+
+.hero-content-governance {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero-content-governance h1 {
+    font-size: 3.8rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-content-governance p {
+    font-size: 1.6rem;
+    font-weight: 400;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.governance-container {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.governance-content {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+.text-column {
+    flex: 1.2;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.text-column h2 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: #004d7a;
+    margin-bottom: 20px;
+}
+
+.text-column h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #004d7a;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+.text-column p, .text-column li {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #555;
+}
+
+.text-column ul, .text-column ol {
+    padding-left: 20px;
+}
+
+.slider-column {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.slider-governance {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    height: 450px;
+    overflow: hidden;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.slide-governance {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.5s ease-in-out;
+}
+
+.prev-governance, .next-governance {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    color: #333;
+    border: none;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    cursor: pointer;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.prev-governance:hover, .next-governance:hover {
+    background-color: #004d7a;
+    color: white;
+}
+
+.prev-governance {
+    left: 15px;
+}
+
+.next-governance {
+    right: 15px;
+}
+
+@media (max-width: 992px) {
+    .governance-content {
+        flex-direction: column;
+    }
+    .slider-column {
+        margin-top: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content-governance h1 {
+        font-size: 2.8rem;
+    }
+    .hero-content-governance p {
+        font-size: 1.3rem;
+    }
+}

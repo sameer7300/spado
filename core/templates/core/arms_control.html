@@ -1,0 +1,169 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Arms Control Disarmament; Sustainable Peace And Development Organization{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+
+    <div class="pt-lg-5 pt-4 pb-lg-5 pb-4 infotechno-section-bg-01">
+        <!--====================  testimonial section ====================-->
+        <!--====================  End of testimonial section  ====================-->
+        <div class="our-experience-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        {% if page_content %}
+                        <p class="dec-text">
+                            {{ page_content.introduction_text|safe }}
+                        </p>
+                        {% else %}
+                        <p class="dec-text">
+                            According to recent estimates, direct and indirect violence claims more than 740,000 lives each year globally. It has been catastrophic to the socio-economic and political stability of any country. It not only injures or kills but is also responsible for triggering forced displacement, eroding social capital, poverty, destroying infrastructure and underdevelopment.
+                        </p>
+                        {% endif %}
+                    </div>
+                   
+                
+                        <div class="col-lg-7 mb-5">
+                        {% if page_content %}
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                                <p>{{ page_content.detailed_description_one|safe }}</p>
+                            </div>
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                                <p>{{ page_content.detailed_description_two|safe }}</p>
+                            </div>
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                                <p>{{ page_content.detailed_description_three|safe }}</p>
+                            </div>
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                                <p>{{ page_content.detailed_description_four|safe }}</p>
+                            </div>
+                        {% else %}
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                            <p>
+                                Pakistan remained victim of armed violence in the recent past and most recently it has acquired a shape of poisonous octopus threatening even the very foundation of this republic. The term armed violence was never novel to the Pakistani society. However, recently there has been exponential increase in the intensity of this phenomenon. Almost on daily basis Pakistan's electronic media is flooded with depressing and moving stories of armed violence from all across Pakistan. Even the situation is so worse that at times victim and perpetrator both don't know the cause of such inhuman acts. These incidents are not confined to specific geographic location or area in Pakistan. Reports suggest that no part of Pakistan can be considered safe and on daily basis her citizens are losing lives to this menace. Unfortunately Pakistan has one of the greatest per capita rates of gun ownership. It is believed that some twenty million small arms and light weapons are in civilian hands. Similarly the rate of private gun ownership in Pakistan is 11.6 fire arms per 100 people which are too high for a country which is politically divided and economically segregated. The above mention facts enunciate the gravity of situation in Pakistan where SALW are available in ample quantity within her four corners.
+                            </p>
+                        </div>
+                        <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                            <p>
+                                SPADO is an active member of the global Control Arms Coalition and International Action Network on Small Arms (IANSA). From the platform of such networks the organization is contributing toward the establishment of an effective Arms Trade Treaty, national control arms regimes and the implementation of the UN program of action on small arms and light weapons.
+                            </p>
+                            </div>
+                        <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                            <p>
+                                Similarly the Geneva Declaration on Armed Violence and Development highlights the role that states and civil society must play in preventing and reducing violence associated with war, crime, and social unrest. The Geneva Declaration commits signatories to Support initiatives to measure the human, social and economic costs of armed violence; undertake assessments to understand and respond to risks and vulnerabilities; evaluate the effectiveness of armed violence prevention and reduction programs around the world; and to disseminate lessons and best practices. SPADO is actively supporting the declaration and encourage the government of Pakistan to sign the Geneva Declaration in its true spirit, which will prove as a harbinger of peace and prosperity in Pakistan.
+                            </p>
+                            </div>
+                        <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                            <p>
+                                In this regard SPADO has been continuously putting its efforts through multilevel interventions for disarmament by helping government and policy institutes as well as communities, civil societies and public institutes through its research studies, policy recommendations, advocacy and campaigning activities.
+                            </p>
+                            </div>
+                        {% endif %}
+
+                     
+                            <div class="faq-wrapper">
+                                <div id="accordion">
+                                    {% for item in accordion_items %}
+                                    <div class="card">
+                                        <div class="card-header" id="heading{{ forloop.counter }}">
+                                            <h5 class="mb-0">
+                                                <button class="btn-link {% if not forloop.first %}collapsed{% endif %}" data-bs-toggle="collapse" data-bs-target="#collapse{{ forloop.counter }}" aria-expanded="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="collapse{{ forloop.counter }}">
+                                                {{ item.title }} <span>
+                                                        <i class="fas fa-chevron-down"></i>
+                                                        <i class="fas fa-chevron-up"></i>
+                                                    </span>
+                                                </button>
+                                            </h5>
+                                        </div>
+
+                                        <div id="collapse{{ forloop.counter }}" class="collapse {% if forloop.first %}show{% endif %}" aria-labelledby="heading{{ forloop.counter }}" data-bs-parent="#accordion">
+                                            <div class="card-body">
+                                                <p>{{ item.content|safe }}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    {% empty %}
+                                    <p>No items to display.</p>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                      
+                        </div>
+
+                    <div class="col-lg-4  m-auto mt-0 order-lg-2">
+                        <div class="row">
+                            <div class="col-lg-12 d-none d-lg-block wow fadeInDown" data-wow-duration="0.5s" data-wow-delay=".3s">
+                                <figure class="mt-4 img-cut1">
+                                    {% if page_content.side_image %}
+                                    <img src="{{ page_content.side_image.url }}" class="img-fluid rounded" alt="Arms Control & Disarmament">
+                                    {% else %}
+                                    <img src="{% static 'images/arms-control-and-disarmanent.jpg' %}" class="img-fluid rounded" alt="Youth Engagement">
+                                    {% endif %}
+                                </figure>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                   
+                    
+                </div>
+
+
+
+            </div>
+        </div>
+
+        <!--===========  feature-large-images-wrapper  Start =============-->
+        <!--===========  feature-large-images-wrapper  End =============-->
+
+
+    </div>
+ 
+</div>
+
+
+<section class=" footer-number pt-2 pb-2" style="background:#054d2f">
+    <div class="container">
+        <div class="row">
+        <div class="col-md-4">
+            
+        </div>
+            <div class="col-md-8">
+                <a href="tel:+923005311671" class="info-link me-4 float-start">
+                    <i  class="info-icon fa fa-phone"></i>
+                    <span  class="info-text"><strong>+92-51-2293658-9</strong></span>
+                </a>
+
+              
+
+                    <a  href="#" class="font-medium d-lg-inline-block  float-start"><i class="fa-solid fa-envelope"></i> info@spado.org.pk</a>
+                <ul class="list ht-social-networks d-xl-inline-block d-none solid-rounded-icon ps-sm-3 float-start">
+
+                    <li class="item">
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-twitter link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-facebook-f link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-instagram link-icon"></i>
+                        </a>
+                    </li>
+
+                </ul>
+               
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

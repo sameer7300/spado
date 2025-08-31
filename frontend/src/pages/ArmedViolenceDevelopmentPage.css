@@ -1,0 +1,446 @@
+/* Armed Violence and Development Page Styles */
+
+/* Hero Section */
+.armed-violence-development-page .hero-section {
+  height: 60vh;
+  min-height: 400px;
+  background: linear-gradient(135deg, #27ae60 0%, #2ecc71 50%, #27ae60 100%);
+  background-image: url('/src/assets/images/armed.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.armed-violence-development-page .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(39, 174, 96, 0.8), rgba(46, 204, 113, 0.9));
+}
+
+.armed-violence-development-page .hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.armed-violence-development-page .hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.armed-violence-development-page .hero-subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Content */
+.armed-violence-development-page .main-content {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.armed-violence-development-page .content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Content Cards */
+.armed-violence-development-page .content-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.armed-violence-development-page .content-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.armed-violence-development-page .declaration-card {
+  border-left: 5px solid #27ae60;
+}
+
+.armed-violence-development-page .objectives-card {
+  border-left: 5px solid var(--success-color);
+}
+
+.armed-violence-development-page .spado-role-card {
+  border-left: 5px solid var(--warning-color);
+}
+
+.armed-violence-development-page .principles-card {
+  border-left: 5px solid var(--info-color);
+}
+
+/* Declaration Content */
+.armed-violence-development-page .declaration-visual {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.armed-violence-development-page .declaration-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #27ae60, #2ecc71);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: white;
+  animation: float 3s ease-in-out infinite;
+  flex-shrink: 0;
+}
+
+.armed-violence-development-page .declaration-visual h3 {
+  color: #27ae60;
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.armed-violence-development-page .declaration-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Objectives Grid */
+.armed-violence-development-page .objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.armed-violence-development-page .objective-item {
+  background: linear-gradient(135deg, #f0fff4, #e6f7ff);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.armed-violence-development-page .objective-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--success-color);
+  background: white;
+}
+
+.armed-violence-development-page .objective-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--success-color), #20c997);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  margin: 0 auto 1rem;
+}
+
+.armed-violence-development-page .objective-item h4 {
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.armed-violence-development-page .objective-item p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* SPADO Role */
+.armed-violence-development-page .role-intro {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.armed-violence-development-page .role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+
+.armed-violence-development-page .role-item {
+  background: linear-gradient(135deg, #fff9e6, #f0f8ff);
+  padding: 1.5rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.armed-violence-development-page .role-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--warning-color);
+  background: white;
+}
+
+.armed-violence-development-page .role-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--warning-color), #f39c12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  color: white;
+  margin: 0 auto 1rem;
+}
+
+.armed-violence-development-page .role-item h4 {
+  color: var(--text-dark);
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.armed-violence-development-page .role-item p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Principles Content */
+.armed-violence-development-page .principles-visual {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.armed-violence-development-page .principles-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--info-color), #138496);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.armed-violence-development-page .principles-visual h3 {
+  color: var(--info-color);
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.armed-violence-development-page .principles-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Sidebar */
+.armed-violence-development-page .sidebar-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #27ae60;
+}
+
+.armed-violence-development-page .sidebar-card h4 {
+  color: #27ae60;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* Detail Items */
+.armed-violence-development-page .detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.armed-violence-development-page .detail-item:last-child {
+  border-bottom: none;
+}
+
+.armed-violence-development-page .detail-label {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.armed-violence-development-page .detail-value {
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.armed-violence-development-page .status-partner {
+  background: #27ae60;
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Focus Area Items */
+.armed-violence-development-page .focus-area-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.armed-violence-development-page .focus-area-item:last-child {
+  border-bottom: none;
+}
+
+.armed-violence-development-page .focus-area-item i {
+  font-size: 1.1rem;
+  width: 20px;
+}
+
+.armed-violence-development-page .focus-area-item span {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* Related Links */
+.armed-violence-development-page .related-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.armed-violence-development-page .related-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: all 0.3s ease;
+}
+
+.armed-violence-development-page .related-link:hover {
+  background: #27ae60;
+  color: white;
+  transform: translateX(5px);
+}
+
+.armed-violence-development-page .related-link i {
+  color: #27ae60;
+  transition: all 0.3s ease;
+}
+
+.armed-violence-development-page .related-link:hover i {
+  color: white;
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .armed-violence-development-page .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .armed-violence-development-page .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .armed-violence-development-page .content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+  
+  .armed-violence-development-page .content-card {
+    padding: 1.5rem;
+  }
+  
+  .armed-violence-development-page .objectives-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .armed-violence-development-page .role-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+  
+  .armed-violence-development-page .declaration-visual {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .armed-violence-development-page .principles-visual {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .armed-violence-development-page .hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .armed-violence-development-page .content-card {
+    padding: 1rem;
+  }
+  
+  .armed-violence-development-page .sidebar-card {
+    padding: 1.5rem;
+  }
+  
+  .armed-violence-development-page .role-grid {
+    grid-template-columns: 1fr;
+  }
+}

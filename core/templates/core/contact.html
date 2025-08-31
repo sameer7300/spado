@@ -1,0 +1,556 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Contact Us, Sustainable Peace And Development Organization{% endblock %}
+
+{% block extra_head %}
+<link href="{% static 'assets/css/newsletterloader.css' %}" rel="stylesheet" />
+<link href="{% static 'assets/css/intltelinput.css' %}" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+
+    <!--====================  Contact us Section Start ====================-->
+    <div class="contact-us-section-wrappaer section-space--pt_60 section-space--pb_70" style="background: linear-gradient(135deg, #f8fafc 0%, #ffffff 50%, #f1f5f9 100%); position: relative; font-family: 'Inter', sans-serif; min-height: 100vh; overflow: hidden;">
+        
+        <!-- Enhanced Background Pattern -->
+        <div style="position: absolute; top: 0; left: 0; right: 0; bottom: 0; background-image: radial-gradient(circle at 20% 50%, rgba(27, 179, 41, 0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(52, 152, 219, 0.08) 0%, transparent 50%), radial-gradient(circle at 40% 80%, rgba(155, 89, 182, 0.06) 0%, transparent 50%); pointer-events: none;"></div>
+        
+        <!-- Floating Elements -->
+        <div style="position: absolute; top: 10%; left: 5%; width: 60px; height: 60px; background: linear-gradient(135deg, rgba(27, 179, 41, 0.1), rgba(52, 152, 219, 0.1)); border-radius: 50%; animation: float 6s ease-in-out infinite; pointer-events: none;"></div>
+        <div style="position: absolute; top: 70%; right: 8%; width: 40px; height: 40px; background: linear-gradient(135deg, rgba(155, 89, 182, 0.1), rgba(27, 179, 41, 0.1)); border-radius: 50%; animation: float 8s ease-in-out infinite reverse; pointer-events: none;"></div>
+        <div style="position: absolute; top: 30%; right: 15%; width: 20px; height: 20px; background: linear-gradient(135deg, rgba(52, 152, 219, 0.15), rgba(155, 89, 182, 0.1)); border-radius: 50%; animation: float 4s ease-in-out infinite; pointer-events: none;"></div>
+        
+        <div class="container" style="position: relative; z-index: 10;">
+            <div class="row align-items-center" style="min-height: 80vh;">
+                
+                <!-- Contact Information Column -->
+                <div class="col-lg-5 mb-5 mb-lg-0">
+                    <div style="position: relative; z-index: 2;">
+                        
+                        <!-- Main Heading with Enhanced Typography -->
+                        <div style="margin-bottom: 3rem;">
+                            <h3 style="font-size: clamp(2rem, 5vw, 3rem); font-weight: 800; background: linear-gradient(135deg, #1e293b, #334155); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem; position: relative; line-height: 1.2;">
+                                Get in touch with us
+                            </h3>
+                            <div style="width: 80px; height: 4px; background: linear-gradient(135deg, #1BB329, #3b82f6, #8b5cf6); border-radius: 2px; margin-bottom: 1.5rem; position: relative;">
+                                <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(135deg, #1BB329, #3b82f6); border-radius: 2px; animation: shimmer 2s infinite;"></div>
+                            </div>
+                            <p style="color: #64748b; font-size: 1.125rem; line-height: 1.7; font-weight: 400; max-width: 90%;">
+                                Have questions or need assistance? Our dedicated team is here to help you every step of the way. Reach out to us anytime, and we'll respond promptly with personalized solutions.
+                            </p>
+                        </div>
+                       
+                        <!-- Enhanced Contact Info Card -->
+                        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.8)); backdrop-filter: blur(20px); border-radius: 24px; padding: 2.5rem; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); border: 1px solid rgba(255, 255, 255, 0.2); position: relative; overflow: hidden; transition: all 0.5s cubic-bezier(0.23, 1, 0.320, 1);" onmouseover="this.style.transform='translateY(-8px) scale(1.02)'; this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)'; this.querySelector('.top-border').style.transform='scaleX(1)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04)'; this.querySelector('.top-border').style.transform='scaleX(0)';">
+                            
+                            <!-- Animated top border -->
+                            <div class="top-border" style="position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: linear-gradient(135deg, #1BB329, #3b82f6, #8b5cf6); transform: scaleX(0); transition: transform 0.6s ease; transform-origin: left;"></div>
+                            
+                            <!-- Decorative gradient overlay -->
+                            <div style="position: absolute; top: -50%; right: -50%; width: 100%; height: 100%; background: radial-gradient(circle, rgba(27, 179, 41, 0.1) 0%, transparent 70%); opacity: 0; transition: opacity 0.5s ease;" onmouseover="this.style.opacity='1'" onmouseout="this.style.opacity='0'"></div>
+                            
+                            <hr style="border: none; height: 1px; background: linear-gradient(90deg, #1BB329, #3b82f6, transparent); margin: 0 0 2rem 0;" />
+                            
+                            <!-- Contact Items -->
+                            <div style="space-y: 1.5rem;">
+                                <!-- Email -->
+                                <div style="margin-bottom: 1.5rem; padding: 1.25rem; background: linear-gradient(135deg, rgba(27, 179, 41, 0.08), rgba(59, 130, 246, 0.05)); border-radius: 16px; transition: all 0.3s ease; border: 1px solid rgba(27, 179, 41, 0.1);" onmouseover="this.style.background='linear-gradient(135deg, rgba(27, 179, 41, 0.12), rgba(59, 130, 246, 0.08))'; this.style.transform='translateX(8px)'; this.style.borderColor='rgba(27, 179, 41, 0.2)';" onmouseout="this.style.background='linear-gradient(135deg, rgba(27, 179, 41, 0.08), rgba(59, 130, 246, 0.05))'; this.style.transform='translateX(0)'; this.style.borderColor='rgba(27, 179, 41, 0.1)';">
+                                    <a href="mailto:info@spado.org.pk" style="color: #1e293b; text-decoration: none; font-weight: 600; display: flex; align-items: center; gap: 1rem; width: 100%; font-size: 1rem; transition: all 0.3s ease;" onmouseover="this.style.color='#1BB329'" onmouseout="this.style.color='#1e293b'">
+                                        <div style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #1BB329, #22c55e); color: white; border-radius: 12px; flex-shrink: 0; box-shadow: 0 4px 8px rgba(27, 179, 41, 0.3); transition: all 0.3s ease;" onmouseover="this.style.transform='scale(1.1) rotate(5deg)'" onmouseout="this.style.transform='scale(1) rotate(0deg)'">
+                                            <i class="fa fa-envelope" style="font-size: 1.125rem;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 0.875rem; color: #64748b; margin-bottom: 0.25rem;">Email us</div>
+                                            <div style="font-weight: 600;">info@spado.org.pk</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <!-- Phone -->
+                                <div style="margin-bottom: 1.5rem; padding: 1.25rem; background: linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(139, 92, 246, 0.05)); border-radius: 16px; transition: all 0.3s ease; border: 1px solid rgba(59, 130, 246, 0.1);" onmouseover="this.style.background='linear-gradient(135deg, rgba(59, 130, 246, 0.12), rgba(139, 92, 246, 0.08))'; this.style.transform='translateX(8px)'; this.style.borderColor='rgba(59, 130, 246, 0.2)';" onmouseout="this.style.background='linear-gradient(135deg, rgba(59, 130, 246, 0.08), rgba(139, 92, 246, 0.05))'; this.style.transform='translateX(0)'; this.style.borderColor='rgba(59, 130, 246, 0.1)';">
+                                    <a href="tel:+92512293659" style="color: #1e293b; text-decoration: none; font-weight: 600; display: flex; align-items: center; gap: 1rem; width: 100%; font-size: 1rem; transition: all 0.3s ease;" onmouseover="this.style.color='#3b82f6'" onmouseout="this.style.color='#1e293b'">
+                                        <div style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #3b82f6, #6366f1); color: white; border-radius: 12px; flex-shrink: 0; box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3); transition: all 0.3s ease;" onmouseover="this.style.transform='scale(1.1) rotate(-5deg)'" onmouseout="this.style.transform='scale(1) rotate(0deg)'">
+                                            <i class="fa fa-phone" style="font-size: 1.125rem;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 0.875rem; color: #64748b; margin-bottom: 0.25rem;">Call us</div>
+                                            <div style="font-weight: 600;">+92-51-2293659</div>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <!-- Location -->
+                                <div style="margin-bottom: 1.5rem; padding: 1.25rem; background: linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(27, 179, 41, 0.05)); border-radius: 16px; transition: all 0.3s ease; border: 1px solid rgba(139, 92, 246, 0.1);" onmouseover="this.style.background='linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(27, 179, 41, 0.08))'; this.style.transform='translateX(8px)'; this.style.borderColor='rgba(139, 92, 246, 0.2)';" onmouseout="this.style.background='linear-gradient(135deg, rgba(139, 92, 246, 0.08), rgba(27, 179, 41, 0.05))'; this.style.transform='translateX(0)'; this.style.borderColor='rgba(139, 92, 246, 0.1)';">
+                                    <a href="https://goo.gl/maps/your-location-link" target="_blank" style="color: #1e293b; text-decoration: none; font-weight: 600; display: flex; align-items: center; gap: 1rem; width: 100%; font-size: 1rem; transition: all 0.3s ease;" onmouseover="this.style.color='#8b5cf6'" onmouseout="this.style.color='#1e293b'">
+                                        <div style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #8b5cf6, #a855f7); color: white; border-radius: 12px; flex-shrink: 0; box-shadow: 0 4px 8px rgba(139, 92, 246, 0.3); transition: all 0.3s ease;" onmouseover="this.style.transform='scale(1.1) rotate(5deg)'" onmouseout="this.style.transform='scale(1) rotate(0deg)'">
+                                            <i class="fa fa-map-marker-alt" style="font-size: 1.125rem;"></i>
+                                        </div>
+                                        <div>
+                                            <div style="font-size: 0.875rem; color: #64748b; margin-bottom: 0.25rem;">Visit us</div>
+                                            <div style="font-weight: 600; line-height: 1.4;">SPADO Office, 4th Floor RDF Center, Near NHA Head Quarter, Islamabad</div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Enhanced Business Hours -->
+                        <div style="background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7)); backdrop-filter: blur(20px); border-radius: 20px; padding: 2rem; margin-top: 2rem; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); border: 1px solid rgba(255, 255, 255, 0.2); transition: all 0.4s ease;" onmouseover="this.style.transform='translateY(-4px)'; this.style.boxShadow='0 20px 25px -5px rgba(0, 0, 0, 0.1)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 10px 15px -3px rgba(0, 0, 0, 0.1)';">
+                            <h4 style="color: #1e293b; font-weight: 700; margin-bottom: 1.5rem; display: flex; align-items: center; gap: 0.75rem; font-size: 1.25rem;">
+                                <div style="width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #1BB329, #22c55e); color: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(27, 179, 41, 0.2);">
+                                    <i class="fa fa-clock" style="font-size: 1rem;"></i>
+                                </div>
+                                Business Hours
+                            </h4>
+                            <div>
+                                <div style="padding: 0.875rem 0; border-bottom: 1px solid rgba(226, 232, 240, 0.6); display: flex; justify-content: space-between; align-items: center; transition: all 0.3s ease;" onmouseover="this.style.background='rgba(27, 179, 41, 0.05)'; this.style.marginLeft='-1rem'; this.style.marginRight='-1rem'; this.style.paddingLeft='1rem'; this.style.paddingRight='1rem'; this.style.borderRadius='8px';" onmouseout="this.style.background='transparent'; this.style.margin='0'; this.style.padding='0.875rem 0'; this.style.borderRadius='0';">
+                                    <span style="font-weight: 600; color: #1e293b;">Monday - Friday</span>
+                                    <span style="color: #22c55e; font-weight: 600; background: rgba(34, 197, 94, 0.1); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">9:00 AM - 5:00 PM</span>
+                                </div>
+                                <div style="padding: 0.875rem 0; border-bottom: 1px solid rgba(226, 232, 240, 0.6); display: flex; justify-content: space-between; align-items: center; transition: all 0.3s ease;" onmouseover="this.style.background='rgba(239, 68, 68, 0.05)'; this.style.marginLeft='-1rem'; this.style.marginRight='-1rem'; this.style.paddingLeft='1rem'; this.style.paddingRight='1rem'; this.style.borderRadius='8px';" onmouseout="this.style.background='transparent'; this.style.margin='0'; this.style.padding='0.875rem 0'; this.style.borderRadius='0';">
+                                    <span style="font-weight: 600; color: #1e293b;">Saturday</span>
+                                    <span style="color: #ef4444; font-weight: 600; background: rgba(239, 68, 68, 0.1); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Closed</span>
+                                </div>
+                                <div style="padding: 0.875rem 0; display: flex; justify-content: space-between; align-items: center; transition: all 0.3s ease;" onmouseover="this.style.background='rgba(239, 68, 68, 0.05)'; this.style.marginLeft='-1rem'; this.style.marginRight='-1rem'; this.style.paddingLeft='1rem'; this.style.paddingRight='1rem'; this.style.borderRadius='8px';" onmouseout="this.style.background='transparent'; this.style.margin='0'; this.style.padding='0.875rem 0'; this.style.borderRadius='0';">
+                                    <span style="font-weight: 600; color: #1e293b;">Sunday</span>
+                                    <span style="color: #ef4444; font-weight: 600; background: rgba(239, 68, 68, 0.1); padding: 0.25rem 0.75rem; border-radius: 20px; font-size: 0.875rem;">Closed</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+               
+                <!-- Contact Form Column -->
+                <div class="col-lg-6 offset-lg-1">
+                    <div style="background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.85)); backdrop-filter: blur(25px); border-radius: 28px; padding: 3rem; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15); border: 1px solid rgba(255, 255, 255, 0.3); position: relative; overflow: hidden; transition: all 0.5s cubic-bezier(0.23, 1, 0.320, 1);" onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 32px 64px -12px rgba(0, 0, 0, 0.2)'; this.querySelector('.bg-effect').style.opacity='1';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.15)'; this.querySelector('.bg-effect').style.opacity='0';">
+                        
+                        <!-- Enhanced Background Effect -->
+                        <div class="bg-effect" style="position: absolute; top: -50%; right: -50%; width: 200%; height: 200%; background: conic-gradient(from 0deg, rgba(27, 179, 41, 0.1), rgba(59, 130, 246, 0.1), rgba(139, 92, 246, 0.1), rgba(27, 179, 41, 0.1)); border-radius: 50%; opacity: 0; transition: all 1s ease; animation: rotate 20s linear infinite;"></div>
+                        
+                        <!-- Form Header -->
+                        <div style="text-align: center; margin-bottom: 2.5rem; position: relative; z-index: 10;">
+                            <h4 style="font-size: 1.75rem; font-weight: 700; color: #1e293b; margin-bottom: 0.5rem;">Send us a message</h4>
+                            <p style="color: #64748b; font-size: 1rem; font-weight: 400;">We'd love to hear from you. Fill out the form below and we'll get back to you as soon as possible.</p>
+                        </div>
+                        
+                        <div class="contact-form-wrap" style="position: relative; z-index: 10;">
+                            <div class="form-inner position-relative">
+                                <!-- Enhanced Loading Overlay -->
+                                <div class="h-100" id="loaderbg" style="background: rgba(255, 255, 255, 0.95); display: none; width: 100%; position: absolute; z-index: 1000; top: 0; left: 0; backdrop-filter: blur(10px); border-radius: 28px;">
+                                    <div id="loader" style="display: none; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+                                        <div style="width: 60px; height: 60px; border: 4px solid #f3f4f6; border-top: 4px solid #1BB329; border-radius: 50%; animation: spin 1s linear infinite; margin-bottom: 1rem;"></div>
+                                        <p style="font-weight: 600; color: #1e293b; font-size: 1.125rem; margin: 0;">Sending your message...</p>
+                                        <p style="color: #64748b; font-size: 0.875rem; margin: 0.5rem 0 0 0;">Please wait a moment</p>
+                                    </div>
+                                </div>
+
+                                <!-- Enhanced Success Message -->
+                                <div class="text-center" style="display: none; background: rgba(0, 0, 0, 0.8); width: 100%; position: absolute; height: 100%; left: 0; top: 0; z-index: 1001; border-radius: 28px; backdrop-filter: blur(5px);" id="resmsg">
+                                    <div style="background: linear-gradient(135deg, #1BB329 0%, #22c55e 100%); border-radius: 24px; box-shadow: 0 25px 50px rgba(27, 179, 41, 0.4); transform: translateY(-50%); margin-top: 50%; border: 2px solid rgba(255, 255, 255, 0.2); padding: 3rem 2rem; margin-left: auto; margin-right: auto; width: 90%; max-width: 400px; position: relative;">
+                                        <div style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); width: 60px; height: 60px; background: rgba(255, 255, 255, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                            <svg viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" style="width: 32px; height: 32px; color: white;">
+                                                <g stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="13" cy="13" r="12"></circle>
+                                                    <path d="M8 13l3 3 7-7" style="animation: checkmark 0.8s ease-in-out;"></path>
+                                                </g>
+                                            </svg>
+                                        </div>
+                                        <h6 style="color: white; font-size: 1.5rem; font-weight: 700; margin: 1rem 0; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Message Sent Successfully!</h6>
+                                        <p style="color: rgba(255, 255, 255, 0.9); font-size: 1rem; line-height: 1.6; font-weight: 400; margin: 0;">Thank you for reaching out to us. We've received your message and will get back to you within 24 hours.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Enhanced Error Message -->
+                                <div class="text-center" style="display: none; background: rgba(0, 0, 0, 0.8); width: 100%; position: absolute; height: 100%; left: 0; top: 0; z-index: 1001; border-radius: 28px; backdrop-filter: blur(5px);" id="errormsg">
+                                    <div style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); border-radius: 24px; box-shadow: 0 25px 50px rgba(239, 68, 68, 0.4); transform: translateY(-50%); margin-top: 50%; border: 2px solid rgba(255, 255, 255, 0.2); padding: 3rem 2rem; margin-left: auto; margin-right: auto; width: 90%; max-width: 400px; position: relative;">
+                                        <div style="position: absolute; top: -30px; left: 50%; transform: translateX(-50%); width: 60px; height: 60px; background: rgba(255, 255, 255, 0.2); border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                                            <svg viewBox="0 0 26 26" xmlns="http://www.w3.org/2000/svg" style="width: 32px; height: 32px; color: white;">
+                                                <g stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+                                                    <circle cx="13" cy="13" r="12"></circle>
+                                                    <path d="M8 8l10 10M18 8l-10 10"></path>
+                                                </g>
+                                            </svg>
+                                        </div>
+                                        <h6 style="color: white; font-size: 1.5rem; font-weight: 700; margin: 1rem 0; text-shadow: 0 2px 10px rgba(0,0,0,0.2);">Message Not Sent!</h6>
+                                        <p style="color: rgba(255, 255, 255, 0.9); font-size: 1rem; line-height: 1.6; font-weight: 400; margin: 0;">We're sorry, there was an error sending your message. Please check your connection and try again, or contact us directly.</p>
+                                    </div>
+                                </div>
+
+                                <!-- Enhanced Form -->
+                                <form id="contactForm" method="post" style="position: relative; z-index: 10;">
+                                    {% csrf_token %}
+                                    <div class="contact-form">
+                                        <div class="row">
+                                            <div class="col-md-6 mb-4">
+                                                <div style="position: relative;">
+                                                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em;">Your Name</label>
+                                                    <input type="text" class="form-control" name="name" placeholder="Enter your full name" required style="border: 2px solid #e5e7eb; border-radius: 16px; padding: 1rem 1.25rem; font-size: 1rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); background: rgba(249, 250, 251, 0.5); font-weight: 500; width: 100%;" onfocus="this.style.outline='none'; this.style.borderColor='#1BB329'; this.style.background='white'; this.style.boxShadow='0 0 0 4px rgba(27, 179, 41, 0.1)'; this.style.transform='translateY(-2px)';" onblur="this.style.borderColor='#e5e7eb'; this.style.background='rgba(249, 250, 251, 0.5)'; this.style.boxShadow='none'; this.style.transform='translateY(0)';">
+                                                </div>
+                                            </div>
+                                            <div class="col-md-6 mb-4">
+                                                <div style="position: relative;">
+                                                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em;">Email Address</label>
+                                                    <input type="email" class="form-control" name="email" placeholder="your.email@example.com" required style="border: 2px solid #e5e7eb; border-radius: 16px; padding: 1rem 1.25rem; font-size: 1rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); background: rgba(249, 250, 251, 0.5); font-weight: 500; width: 100%;" onfocus="this.style.outline='none'; this.style.borderColor='#3b82f6'; this.style.background='white'; this.style.boxShadow='0 0 0 4px rgba(59, 130, 246, 0.1)'; this.style.transform='translateY(-2px)';" onblur="this.style.borderColor='#e5e7eb'; this.style.background='rgba(249, 250, 251, 0.5)'; this.style.boxShadow='none'; this.style.transform='translateY(0)';">
+                                                </div>
+                                            </div>
+                                            <div class="col-12 mb-4">
+                                                <div style="position: relative;">
+                                                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em;">Phone Number</label>
+                                                    <input type="tel" class="form-control" name="phone" placeholder="+92 XXX XXXXXXX" required style="border: 2px solid #e5e7eb; border-radius: 16px; padding: 1rem 1.25rem; font-size: 1rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); background: rgba(249, 250, 251, 0.5); font-weight: 500; width: 100%;" onfocus="this.style.outline='none'; this.style.borderColor='#8b5cf6'; this.style.background='white'; this.style.boxShadow='0 0 0 4px rgba(139, 92, 246, 0.1)'; this.style.transform='translateY(-2px)';" onblur="this.style.borderColor='#e5e7eb'; this.style.background='rgba(249, 250, 251, 0.5)'; this.style.boxShadow='none'; this.style.transform='translateY(0)';">
+                                                </div>
+                                            </div>
+                                            <div class="col-12 mb-4">
+                                                <div style="position: relative;">
+                                                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em;">Subject</label>
+                                                    <select class="form-control" name="subject" required style="border: 2px solid #e5e7eb; border-radius: 16px; padding: 1rem 1.25rem; font-size: 1rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); background: rgba(249, 250, 251, 0.5); font-weight: 500; width: 100%; cursor: pointer; appearance: none; background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23374151%22 stroke-width=%222%22><path d=%22M6 9l6 6 6-6%22/></svg>'); background-repeat: no-repeat; background-position: right 1rem center; background-size: 1.5rem;" onfocus="this.style.outline='none'; this.style.borderColor='#f59e0b'; this.style.background='white'; this.style.boxShadow='0 0 0 4px rgba(245, 158, 11, 0.1)'; this.style.transform='translateY(-2px)';" onblur="this.style.borderColor='#e5e7eb'; this.style.background='rgba(249, 250, 251, 0.5)'; this.style.boxShadow='none'; this.style.transform='translateY(0)';">
+                                                        <option value="" style="color: #9ca3af;">Select a subject</option>
+                                                        <option value="General Inquiry">💬 General Inquiry</option>
+                                                        <option value="Partnership">🤝 Partnership</option>
+                                                        <option value="Media Request">📺 Media Request</option>
+                                                        <option value="Careers">💼 Careers</option>
+                                                        <option value="Support">🛠️ Technical Support</option>
+                                                        <option value="Other">📋 Other</option>
+                                                    </select>
+                                                </div>
+                                            </div>
+                                            <div class="col-12 mb-4">
+                                                <div style="position: relative;">
+                                                    <label style="display: block; font-weight: 600; color: #374151; margin-bottom: 0.5rem; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.05em;">Message</label>
+                                                    <textarea class="form-control" name="message" rows="5" placeholder="Tell us about your project, question, or how we can help you..." required style="border: 2px solid #e5e7eb; border-radius: 16px; padding: 1rem 1.25rem; font-size: 1rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); background: rgba(249, 250, 251, 0.5); font-weight: 500; width: 100%; resize: vertical; min-height: 120px; font-family: inherit;" onfocus="this.style.outline='none'; this.style.borderColor='#ec4899'; this.style.background='white'; this.style.boxShadow='0 0 0 4px rgba(236, 72, 153, 0.1)'; this.style.transform='translateY(-2px)';" onblur="this.style.borderColor='#e5e7eb'; this.style.background='rgba(249, 250, 251, 0.5)'; this.style.boxShadow='none'; this.style.transform='translateY(0)';"></textarea>
+                                                </div>
+                                            </div>
+                                            <div class="col-12">
+                                                <div style="text-align: center;">
+                                                    <button type="submit" style="background: linear-gradient(135deg, #1BB329, #22c55e, #3b82f6); border: none; padding: 1rem 3rem; border-radius: 50px; color: white; font-weight: 700; font-size: 1.125rem; cursor: pointer; transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); position: relative; overflow: hidden; min-width: 220px; text-transform: uppercase; letter-spacing: 0.05em; box-shadow: 0 10px 25px rgba(27, 179, 41, 0.3);" onmouseover="this.style.transform='translateY(-4px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(27, 179, 41, 0.4)'; this.querySelector('.btn-shine').style.left='100%';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 10px 25px rgba(27, 179, 41, 0.3)'; this.querySelector('.btn-shine').style.left='-100%';" onfocus="this.style.boxShadow='0 0 0 4px rgba(27, 179, 41, 0.25)';" onblur="this.style.boxShadow='0 10px 25px rgba(27, 179, 41, 0.3)';">
+                                                        <span class="btn-shine" style="position: absolute; top: 0; left: -100%; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent); transition: left 0.6s ease; pointer-events: none;"></span>
+                                                        <span style="position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; gap: 0.5rem;">
+                                                            <i class="fa fa-paper-plane" style="font-size: 1rem;"></i>
+                                                            Send Message
+                                                        </span>
+                                                    </button>
+                                                    <p style="color: #6b7280; font-size: 0.875rem; margin-top: 1rem; font-weight: 500;">We typically respond within 24 hours</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Enhanced Google Maps -->
+                    <div style="background: linear-gradient(135deg, rgba(255,255,255,0.9), rgba(255,255,255,0.7)); backdrop-filter: blur(20px); border-radius: 24px; overflow: hidden; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); margin-top: 2rem; height: 400px; transition: all 0.4s ease; border: 1px solid rgba(255, 255, 255, 0.2); position: relative;" onmouseover="this.style.transform='scale(1.02)'; this.style.boxShadow='0 25px 50px -12px rgba(0, 0, 0, 0.25)';" onmouseout="this.style.transform='scale(1)'; this.style.boxShadow='0 20px 25px -5px rgba(0, 0, 0, 0.1)';">
+                        
+                        <!-- Map Header -->
+                        <div style="position: absolute; top: 0; left: 0; right: 0; background: linear-gradient(135deg, rgba(255,255,255,0.95), rgba(255,255,255,0.8)); backdrop-filter: blur(10px); padding: 1rem; z-index: 10; border-bottom: 1px solid rgba(229, 231, 235, 0.3);">
+                            <h5 style="font-size: 1.125rem; font-weight: 700; color: #1e293b; margin: 0; display: flex; align-items: center; gap: 0.5rem;">
+                                <i class="fa fa-map-marked-alt" style="color: #1BB329;"></i>
+                                Find Us Here
+                            </h5>
+                        </div>
+                        
+                        <iframe 
+                            style="width: 100%; height: 100%; border: none; padding-top: 60px; box-sizing: border-box;"
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3321.234567890123!2d73.0479!3d33.6844!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzPCsDQxJzAzLjgiTiA3M8KwMDInNTIuNCJF!5e0!3m2!1sen!2spk!4v1234567890"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="SPADO Office Location - 4th Floor RDF Center, Near NHA Head Quarter, Islamabad">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--====================  Contact us Section End  ====================-->
+</div>
+
+<style>
+/* Keyframe Animations */
+@keyframes checkmark {
+    0% { stroke-dasharray: 0 50; }
+    100% { stroke-dasharray: 50 0; }
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+}
+
+@keyframes rotate {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+
+/* Enhanced Responsive Design */
+@media (max-width: 1024px) {
+    .col-lg-6.offset-lg-1 {
+        margin-left: 0 !important;
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .contact-us-section-wrappaer {
+        padding: 2rem 0 !important;
+    }
+    
+    .container .row {
+        margin: 0 !important;
+    }
+    
+    .col-lg-5 > div > h3 {
+        font-size: 2rem !important;
+        text-align: center;
+    }
+    
+    .col-lg-5 > div > div:first-of-type {
+        text-align: center;
+        margin-bottom: 2rem !important;
+    }
+    
+    .col-lg-6 > div,
+    .conact-info-wrap {
+        padding: 2rem !important;
+        margin: 1rem 0 !important;
+    }
+
+    .business-hours {
+        margin-top: 1rem !important;
+    }
+
+    .map-section {
+        height: 300px !important;
+        margin-top: 1rem !important;
+    }
+    
+    .col-md-6 {
+        padding-right: 0.75rem;
+        padding-left: 0.75rem;
+    }
+    
+    .floating-elements {
+        display: none !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-us-section-wrappaer {
+        padding: 1rem 0 !important;
+    }
+    
+    .col-lg-5 > div,
+    .col-lg-6 > div {
+        padding: 1.5rem !important;
+        border-radius: 20px !important;
+    }
+    
+    .business-hours,
+    .conact-info-wrap {
+        padding: 1.5rem !important;
+        border-radius: 16px !important;
+    }
+    
+    .row > div {
+        margin-bottom: 1rem;
+    }
+}
+
+/* Accessibility Improvements */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+/* Focus styles for better accessibility */
+button:focus,
+input:focus,
+select:focus,
+textarea:focus,
+a:focus {
+    outline: 2px solid #1BB329 !important;
+    outline-offset: 2px !important;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .contact-us-section-wrappaer {
+        background: #ffffff !important;
+    }
+    
+    .conact-info-wrap,
+    .business-hours,
+    .col-lg-6 > div {
+        border: 2px solid #000000 !important;
+        background: #ffffff !important;
+    }
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.getElementById('contactForm');
+    const loaderbg = document.getElementById('loaderbg');
+    const loader = document.getElementById('loader');
+    const successMsg = document.getElementById('resmsg');
+    const errorMsg = document.getElementById('errormsg');
+    
+    // Form validation enhancement
+    const inputs = form.querySelectorAll('input, select, textarea');
+    inputs.forEach(input => {
+        // Real-time validation feedback
+        input.addEventListener('input', function() {
+            if (this.checkValidity()) {
+                this.style.borderColor = '#22c55e';
+                this.style.background = 'rgba(34, 197, 94, 0.05)';
+            } else {
+                this.style.borderColor = '#ef4444';
+                this.style.background = 'rgba(239, 68, 68, 0.05)';
+            }
+        });
+        
+        // Reset styles on blur if valid
+        input.addEventListener('blur', function() {
+            if (this.checkValidity()) {
+                this.style.borderColor = '#e5e7eb';
+                this.style.background = 'rgba(249, 250, 251, 0.5)';
+            }
+        });
+    });
+    
+    form.addEventListener('submit', function(e) {
+        e.preventDefault();
+        
+        // Validate form before submission
+        if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+        }
+        
+        // Show enhanced loader
+        loaderbg.style.display = 'block';
+        loader.style.display = 'block';
+        
+        // Disable form during submission
+        const submitButton = form.querySelector('button[type="submit"]');
+        submitButton.disabled = true;
+        submitButton.style.opacity = '0.7';
+        submitButton.style.cursor = 'not-allowed';
+        
+        // Get form data
+        const formData = new FormData(form);
+        
+        // Send AJAX request
+        fetch('{% url "contact_form" %}', {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'X-Requested-With': 'XMLHttpRequest'
+            }
+        })
+        .then(response => {
+            if (!response.ok) {
+                throw new Error('Network response was not ok');
+            }
+            return response.json();
+        })
+        .then(data => {
+            // Hide loader
+            loaderbg.style.display = 'none';
+            loader.style.display = 'none';
+            
+            // Re-enable submit button
+            submitButton.disabled = false;
+            submitButton.style.opacity = '1';
+            submitButton.style.cursor = 'pointer';
+            
+            if (data.success) {
+                // Show success message with enhanced animation
+                successMsg.style.display = 'flex';
+                successMsg.classList.add('animate__animated', 'animate__fadeInUp');
+                
+                // Reset form with animation
+                form.reset();
+                inputs.forEach(input => {
+                    input.style.borderColor = '#e5e7eb';
+                    input.style.background = 'rgba(249, 250, 251, 0.5)';
+                });
+                
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    successMsg.classList.remove('animate__fadeInUp');
+                    successMsg.classList.add('animate__fadeOut');
+                    setTimeout(() => {
+                        successMsg.style.display = 'none';
+                        successMsg.classList.remove('animate__animated', 'animate__fadeOut');
+                    }, 500);
+                }, 5000);
+            } else {
+                throw new Error(data.message || 'Form submission failed');
+            }
+        })
+        .catch(error => {
+            console.error('Form submission error:', error);
+            
+            // Hide loader
+            loaderbg.style.display = 'none';
+            loader.style.display = 'none';
+            
+            // Re-enable submit button
+            submitButton.disabled = false;
+            submitButton.style.opacity = '1';
+            submitButton.style.cursor = 'pointer';
+            
+            // Show error message
+            errorMsg.style.display = 'flex';
+            errorMsg.classList.add('animate__animated', 'animate__fadeInUp');
+            
+            setTimeout(() => {
+                errorMsg.classList.remove('animate__fadeInUp');
+                errorMsg.classList.add('animate__fadeOut');
+                setTimeout(() => {
+                    errorMsg.style.display = 'none';
+                    errorMsg.classList.remove('animate__animated', 'animate__fadeOut');
+                }, 500);
+            }, 4000);
+        });
+    });
+    
+    // Enhanced phone number formatting
+    const phoneInput = form.querySelector('input[name="phone"]');
+    if (phoneInput) {
+        phoneInput.addEventListener('input', function() {
+            let value = this.value.replace(/\D/g, '');
+            if (value.startsWith('92')) {
+                value = '+' + value;
+            } else if (value.startsWith('0')) {
+                value = '+92' + value.substring(1);
+            } else if (!value.startsWith('+92')) {
+                value = '+92' + value;
+            }
+            this.value = value;
+        });
+    }
+});
+</script>
+{% endblock %}

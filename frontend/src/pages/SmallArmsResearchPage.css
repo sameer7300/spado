@@ -1,0 +1,570 @@
+/* Small Arms Research Page Styles */
+
+/* Hero Section */
+.small-arms-research-page .hero-section {
+  height: 60vh;
+  min-height: 400px;
+  background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%);
+  background-image: url('/src/assets/images/small-arms.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.small-arms-research-page .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(44, 62, 80, 0.8), rgba(52, 73, 94, 0.9));
+}
+
+.small-arms-research-page .hero-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.small-arms-research-page .hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.small-arms-research-page .hero-subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Main Content */
+.small-arms-research-page .main-content {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.small-arms-research-page .content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Content Cards */
+.small-arms-research-page .content-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.small-arms-research-page .content-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.small-arms-research-page .intro-card {
+  border-left: 5px solid var(--primary-color);
+}
+
+.small-arms-research-page .focus-areas-card {
+  border-left: 5px solid var(--success-color);
+}
+
+.small-arms-research-page .findings-card {
+  border-left: 5px solid var(--warning-color);
+}
+
+.small-arms-research-page .categories-card {
+  border-left: 5px solid var(--info-color);
+}
+
+/* Section Headers */
+.small-arms-research-page .section-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.small-arms-research-page .section-badge {
+  display: inline-block;
+  padding: 0.5rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+}
+
+.small-arms-research-page .gradient-badge.primary {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+.small-arms-research-page .gradient-badge.success {
+  background: linear-gradient(135deg, var(--success-color), #20c997);
+}
+
+.small-arms-research-page .gradient-badge.warning {
+  background: linear-gradient(135deg, var(--warning-color), #f39c12);
+}
+
+.small-arms-research-page .gradient-badge.info {
+  background: linear-gradient(135deg, var(--info-color), #138496);
+}
+
+/* Intro Content */
+.small-arms-research-page .intro-visual {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.small-arms-research-page .research-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  color: white;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.small-arms-research-page .intro-visual h3 {
+  color: var(--primary-color);
+  font-size: 1.8rem;
+  margin-bottom: 0;
+  font-weight: 700;
+}
+
+.small-arms-research-page .intro-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 1.5rem;
+}
+
+/* Focus Areas Grid */
+.small-arms-research-page .focus-intro {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.small-arms-research-page .focus-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.small-arms-research-page .focus-item {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  padding: 2rem;
+  border-radius: 12px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.small-arms-research-page .focus-item:hover {
+  transform: translateY(-3px);
+  border-color: var(--success-color);
+  background: white;
+}
+
+.small-arms-research-page .focus-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--success-color), #20c997);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  margin: 0 auto 1rem;
+}
+
+.small-arms-research-page .focus-item h4 {
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.small-arms-research-page .focus-item p {
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Findings Content */
+.small-arms-research-page .findings-visual {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.small-arms-research-page .findings-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--warning-color), #f39c12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.small-arms-research-page .findings-visual h3 {
+  color: var(--warning-color);
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700;
+}
+
+.small-arms-research-page .findings-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.small-arms-research-page .impact-metrics {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.small-arms-research-page .metric-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, #fff9e6, #f0f8ff);
+  border-radius: 12px;
+  border-left: 4px solid var(--warning-color);
+}
+
+.small-arms-research-page .metric-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--warning-color), #f39c12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.small-arms-research-page .metric-content h5 {
+  color: var(--text-dark);
+  margin-bottom: 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.small-arms-research-page .metric-content p {
+  color: var(--text-muted);
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Category Tags */
+.small-arms-research-page .category-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.small-arms-research-page .category-tag {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.small-arms-research-page .category-tag.campaigns {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.small-arms-research-page .category-tag.weapons {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+}
+
+.small-arms-research-page .category-tag.research {
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+.small-arms-research-page .category-tag.small-arms {
+  background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
+
+.small-arms-research-page .category-tag.projects {
+  background: linear-gradient(135deg, var(--success-color), #20c997);
+}
+
+.small-arms-research-page .category-tag.spado {
+  background: linear-gradient(135deg, var(--info-color), #138496);
+}
+
+.small-arms-research-page .category-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar */
+.small-arms-research-page .sidebar-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid var(--primary-color);
+}
+
+.small-arms-research-page .sidebar-card h4 {
+  color: var(--primary-color);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+/* Research Details */
+.small-arms-research-page .detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.small-arms-research-page .detail-item:last-child {
+  border-bottom: none;
+}
+
+.small-arms-research-page .detail-label {
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.small-arms-research-page .detail-value {
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.small-arms-research-page .status-completed {
+  background: var(--success-color);
+  color: white;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Statistics */
+.small-arms-research-page .stat-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.small-arms-research-page .stat-item:last-child {
+  border-bottom: none;
+}
+
+.small-arms-research-page .stat-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  color: white;
+  flex-shrink: 0;
+}
+
+.small-arms-research-page .stat-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.small-arms-research-page .stat-number {
+  font-weight: 700;
+  color: var(--text-dark);
+  font-size: 1rem;
+}
+
+.small-arms-research-page .stat-label {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* Related Links */
+.small-arms-research-page .related-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.small-arms-research-page .related-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  border-radius: 8px;
+  text-decoration: none;
+  color: var(--text-dark);
+  transition: all 0.3s ease;
+}
+
+.small-arms-research-page .related-link:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateX(5px);
+}
+
+.small-arms-research-page .related-link i {
+  color: var(--primary-color);
+  transition: all 0.3s ease;
+}
+
+.small-arms-research-page .related-link:hover i {
+  color: white;
+}
+
+/* Contact Info */
+.small-arms-research-page .contact-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  color: var(--text-muted);
+}
+
+.small-arms-research-page .contact-item i {
+  color: var(--primary-color);
+  width: 20px;
+}
+
+.small-arms-research-page .social-links {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  justify-content: center;
+}
+
+.small-arms-research-page .social-links a {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.small-arms-research-page .social-links a:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .small-arms-research-page .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .small-arms-research-page .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .small-arms-research-page .content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+  
+  .small-arms-research-page .content-card {
+    padding: 1.5rem;
+  }
+  
+  .small-arms-research-page .focus-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .small-arms-research-page .findings-visual {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+  }
+  
+  .small-arms-research-page .category-tags {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .small-arms-research-page .hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .small-arms-research-page .content-card {
+    padding: 1rem;
+  }
+  
+  .small-arms-research-page .sidebar-card {
+    padding: 1.5rem;
+  }
+  
+  .small-arms-research-page .focus-item {
+    padding: 1.5rem;
+  }
+}

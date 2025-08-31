@@ -1,0 +1,278 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}About Us - Spado{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+
+    <div class="pt-lg-5 pt-4 pb-lg-5 pb-4 infotechno-section-bg-01">
+        
+        <div class="our-experience-wrapper">
+            <div class="container">
+                <div class="col-12 mb-5">
+                    <h5 class="bg-success text-white d-inline-block p-1 ps-3 pe-3">{{ mission.goal_title|default:"Goal" }}</h5>
+                    <h4>{{ mission.goal_content|default:"SPADO aims at providing a peaceful environment to all human beings especially those living in poverty and marginalized communities, where they can utilize their potentials for sustainable development." }}</h4>
+                  
+                </div>
+              
+                <div class="row align-items-center">
+                   
+                    <div class="col-12">
+                        <div class="h1-title position-relative wow fadeInLeft">
+                            <h6 class="section-sub-title text-success mb-10 d-inline-block pe-3" style="background:#eff6fa"><span class="">{{ mission.mission_title|default:"Our Mission" }}</span></h6>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 m-auto me-auto order-lg-2 wow animated">
+                        <div class="row">
+                            <div class="col-lg-12 d-none d-lg-block wow fadeInDown" data-wow-duration="0.5s" data-wow-delay=".3s">
+                                <figure class="mt-4 img-cut1">
+                                    <img src="{% if mission.mission_image %}{{ mission.mission_image.url }}{% else %}{% static 'assets/images/aboutus.jpg' %}{% endif %}" class="img-fluid rounded" />
+                                </figure>
+                            </div>
+                            
+                        </div>
+                    </div>
+                    <div class="col-lg-8 me-auto mt-30  wow fadeInUp" data-wow-duration="0.9s" data-wow-delay=".7s">
+                        <div class="machine-learning-about-content">
+                            <div class="section-title mb-20">
+                                
+                                <div class="section-title-wrap text-left section-space--mb_30">
+                                  
+                                    <h3 class="heading">
+                                        <span class="">
+                                            {{ mission.mission_heading|default:"A culture of Peace, Justice, Empowerment and Development based on the human values of ethics" }}
+                                        </span>
+                                    </h3>
+                                </div>
+                                
+
+                                <p class="dec-text mt-20 ">
+                                    {{ mission.mission_description_1|default:"Sustainable Peace And Development Organization (SPADO) is registered with 'Securities and Exchange Commission of Pakistan (SECP)' under Section 42 of the Company's Ordinance 1984 as a non-profit, non-political and non-government organization. Since its establishment in 2002 under the Societies Registration Act of 1860 SPADO has evolved as an experienced and dedicated peace and development organization." }}
+                                </p>
+
+                                <p>
+                                    {{ mission.mission_description_2|default:"Since its inception, SPADO is actively involved in addressing the issues of peace, non-violence, mutual co-existence and arms control at national, regional and international levels. SPADO has actively contributed to various regional and international peace and disarmament initiatives both within and outside the United Nations system." }}
+                                </p>
+
+
+
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                
+
+
+            </div>
+        </div>
+
+    </div>
+ 
+</div>
+
+<div class="cta-image-area_one section-space--ptb_80 cta-bg-image_two">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-9 ms-auto ">
+
+                <h6 class="section-sub-title mb-2 text-white"><span><span class="text-black">Join</span> Our</span></h6>
+                    <h2 class="heading text-white ">
+
+                        Growing and Talented Youth
+                    </h2>
+               
+            </div>
+            
+           
+            <div class="col-12">
+                <div class="our-history-wrapper section-space--pt_40">
+                 
+                                  
+                                    <div class="ht-timeline style-01">
+                                        <ul class="tm-timeline-list ht-animation-queue">
+                                            <li class="line"></li>
+                                            <li class="item animate">
+                                                <div class="dots">
+                                                    <div class="middle-dot"></div>
+                                                </div>
+
+                                                <div class="row align-items-center">
+                                                    <div class="col-md-6 timeline-col timeline-feature">
+                                                        <div class="inner">
+                                                            
+
+                                                            <div class="photo">
+                                                                <img src="{% static 'assets/images/mission2.jpg' %}" alt="timeline-image-01" class="img-fluid">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="col-md-6 timeline-col  timeline-info">
+                                                        <div class="inner">
+                                                            <div class="content-wrap">
+                                                                <div class="content-body">
+                                                    
+                                                        <div class="contact-form-wrap">
+
+                                                           
+                                                            <form class="contact-form" id="contact-form-2" action="#" method="post">
+                                                                {% csrf_token %}
+                                                                <div class="contact-form__two">
+                                                                    <div class="contact-input">
+                                                                        <div class="contact-inner">
+                                                                            <input name="con_name" type="text" placeholder="Name *">
+                                                                        </div>
+                                                                        <div class="contact-inner">
+                                                                            <input name="con_name" type="text" placeholder="Age *">
+                                                                        </div>
+                                                                        <div class="contact-inner">
+                                                                            <input name="phone" type="email" placeholder="03XXXXXXXXXX *">
+                                                                        </div>
+                                                                        <div class="contact-inner">
+                                                                            <input name="con_email" type="email" placeholder="Email *">
+                                                                        </div>
+                                                                    </div>
+                                                                    
+                                                                    <div class="contact-inner contact-message">
+                                                                        <textarea name="con_message" placeholder="Please describe what you need."></textarea>
+                                                                    </div>
+                                                                    <div class="comment-submit-btn">
+                                                                        <button class="ht-btn ht-btn-md" type="submit">Submit Now</button>
+                                                                        <p class="form-messege-2"></p>
+                                                                    </div>
+                                                                </div>
+                                                            </form>
+                                                        </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                           
+                                        </ul>
+                                    </div>
+                              
+                           
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!--====================  testimonial section ====================-->
+<div class="testimonial-slider-area section-space--ptb_60 bg-gray-3">
+    <div class="container-fluid container-fluid--cp-80">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-title-wrap text-center section-space--mb_60">
+                    <h6 class="section-sub-title mb-2 text-success"><span>Testimonials</span></h6>
+                    <h2 class="heading">What People Says About Us</h2>
+                </div>
+                <div class="testimonial-slider">
+                    <div class="swiper-container testimonial-slider__container-two">
+                        <div class="swiper-wrapper testimonial-slider__wrapper">
+                            <div class="swiper-slide">
+                                <div class="testimonial-slider__single">
+                                    <h5 class="testimonial-subject">Community Leader</h5>
+                                    <div class="testimonial-slider__text">Thanks to SPADO, our village now has access to clean water and proper sanitation. This has changed our lives and brought us hope for the future. </div>
+                                    <div class="author-info">
+                                        <div class="testimonial-slider__media">
+                                            <img src="{% static 'assets/images/no-photo.jpg' %}" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="testimonial-slider__author">
+                                            <h6 class="name">Ismail</h6>
+                                            <span class="designation">CEO</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-slider__single">
+                                    <h5 class="testimonial-subject">Student Beneficiary</h5>
+                                    <div class="testimonial-slider__text">With SPADO's educational support, I can continue my studies and dream of a brighter future. They gave us the opportunity we needed. </div>
+                                    <div class="author-info">
+                                        <div class="testimonial-slider__media">
+                                            <img src="{% static 'assets/images/no-photo.jpg' %}" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="testimonial-slider__author">
+                                            <h6 class="name">Bilal Ahmed</h6>
+                                            <span class="designation">Student</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                            <div class="swiper-slide">
+                                <div class="testimonial-slider__single">
+                                    <h5 class="testimonial-subject">Medical Aid Recipient</h5>
+                                    <div class="testimonial-slider__text">SPADO's healthcare services saved my child's life. They provided essential care when we had no other options. </div>
+                                    <div class="author-info">
+                                        <div class="testimonial-slider__media">
+                                            <img src="{% static 'assets/images/no-photo.jpg' %}" class="img-fluid" alt="">
+                                        </div>
+                                        <div class="testimonial-slider__author">
+                                            <h6 class="name">Zahid Khan</h6>
+                                            <span class="designation">Health Director</span>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-pagination swiper-pagination-t0"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--====================  End of testimonial section  ====================-->
+
+<section class=" footer-number pt-2 pb-2" style="background:#054d2f">
+    <div class="container">
+        <div class="row">
+        <div class="col-md-4">
+            
+        </div>
+            <div class="col-md-8">
+                <a href="tel:+923005311671" class="info-link me-4 float-start">
+                    <i  class="info-icon fa fa-phone"></i>
+                    <span  class="info-text"><strong>+92-51-2293658-9</strong></span>
+                </a>
+
+              
+
+                    <a  href="#" class="font-medium d-lg-inline-block  float-start"><i class="fa-solid fa-envelope"></i> info@spado.org.pk</a>
+                <ul class="list ht-social-networks d-xl-inline-block d-none solid-rounded-icon ps-sm-3 float-start">
+
+                    <li class="item">
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-twitter link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-facebook-f link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-instagram link-icon"></i>
+                        </a>
+                    </li>
+
+                </ul>
+               
+            </div>
+        </div>
+    </div>
+</section>
+
+</div>
+{% endblock %}

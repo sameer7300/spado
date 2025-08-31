@@ -1,0 +1,498 @@
+/* Climate Change Page Styles */
+.climate-change-page {
+  min-height: 100vh;
+}
+
+/* Loading and Error States */
+.climate-change-loading,
+.climate-change-error {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  text-align: center;
+}
+
+.loading-spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #2c5530;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Default Hero Section */
+.default-hero {
+  position: relative;
+  height: 60vh;
+  background: linear-gradient(135deg, #2c5530 0%, #4a7c59 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  font-weight: 300;
+  line-height: 1.6;
+  opacity: 0.95;
+}
+
+/* Introduction Section - Full Width */
+.introduction-section {
+  background: #f8f9fa;
+  padding: 80px 0;
+}
+
+.introduction-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.introduction-text {
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #333;
+  font-weight: 400;
+  margin: 0;
+  padding: 0 20px;
+}
+
+/* Main Content Section with Gallery */
+.main-content-section {
+  padding: 100px 0;
+  background: white;
+}
+
+.content-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 60px;
+  align-items: start;
+}
+
+/* Text Content */
+.text-content {
+  padding-right: 40px;
+}
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c5530;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+}
+
+.formatted-content {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+}
+
+.content-paragraph {
+  margin-bottom: 1.5rem;
+}
+
+.bullet-point {
+  margin-bottom: 0.8rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.bullet-point::before {
+  content: '•';
+  color: #2c5530;
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+/* Vertical Gallery */
+.vertical-gallery {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.gallery-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: #2c5530;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.gallery-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.image-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  padding: 20px;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover .image-overlay {
+  transform: translateY(0);
+}
+
+.image-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.image-caption {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* Cards Section */
+.cards-section {
+  padding: 100px 0;
+  background: #f8f9fa;
+}
+
+.cards-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #2c5530;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.cards-slider {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #2c5530;
+  color: white;
+  border: none;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 10;
+  box-shadow: 0 4px 15px rgba(44, 85, 48, 0.3);
+}
+
+.slider-btn:hover:not(:disabled) {
+  background: #4a7c59;
+  transform: translateY(-50%) scale(1.1);
+}
+
+.slider-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.prev-btn {
+  left: -25px;
+}
+
+.next-btn {
+  right: -25px;
+}
+
+.cards-container {
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.cards-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.cards-slide {
+  min-width: 100%;
+  flex-shrink: 0;
+}
+
+.cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  padding: 0 20px;
+}
+
+/* Climate Cards */
+.climate-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.climate-card.clickable {
+  cursor: pointer;
+}
+
+.climate-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.card-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.climate-card:hover .card-image img {
+  transform: scale(1.05);
+}
+
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, rgba(44, 85, 48, 0.8), rgba(74, 124, 89, 0.6));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.climate-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.card-title {
+  color: white;
+  font-size: 1.3rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0 20px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.card-content {
+  padding: 25px;
+}
+
+.card-description {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.card-link-indicator {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: #2c5530;
+  font-weight: 600;
+  font-size: 0.9rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.climate-card.clickable:hover .card-link-indicator {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slider Indicators */
+.slider-indicators {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 40px;
+}
+
+.indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: none;
+  background: #ddd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.indicator.active {
+  background: #2c5530;
+  transform: scale(1.2);
+}
+
+.indicator:hover {
+  background: #4a7c59;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .content-layout {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .text-content {
+    padding-right: 0;
+  }
+  
+  .vertical-gallery {
+    position: static;
+  }
+  
+  .gallery-images {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+  }
+  
+  .cards-row {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .introduction-text {
+    font-size: 1.2rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .cards-title {
+    font-size: 2.2rem;
+  }
+  
+  .cards-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  
+  .slider-btn {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .prev-btn {
+    left: -20px;
+  }
+  
+  .next-btn {
+    right: -20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-content-section,
+  .cards-section {
+    padding: 60px 0;
+  }
+  
+  .introduction-section {
+    padding: 60px 0;
+  }
+  
+  .cards-title {
+    margin-bottom: 2rem;
+  }
+  
+  .gallery-images {
+    grid-template-columns: 1fr;
+  }
+  
+  .slider-btn {
+    display: none;
+  }
+}

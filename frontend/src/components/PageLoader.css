@@ -1,0 +1,219 @@
+/* PageLoader - Global Loading Component */
+.page-loader-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fdf8 50%, #f2fdf2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.page-loader-container {
+  text-align: center;
+  max-width: 300px;
+  width: 100%;
+  padding: 2rem;
+}
+
+/* SPADO Logo Loader */
+.spado-logo-loader {
+  margin-bottom: 2rem;
+}
+
+.logo-circle {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #01411C 0%, #006633 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  animation: pulse 2s ease-in-out infinite;
+  box-shadow: 0 4px 20px rgba(1, 65, 28, 0.3);
+}
+
+.logo-circle i {
+  color: white;
+  font-size: 2rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.loading-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.loading-text span {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #01411C;
+  letter-spacing: 2px;
+  animation: fadeInUp 0.8s ease-out;
+}
+
+/* Loading Dots */
+.loading-dots {
+  display: flex;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+.loading-dots span {
+  width: 8px;
+  height: 8px;
+  background: #01411C;
+  border-radius: 50%;
+  animation: bounce 1.4s ease-in-out infinite both;
+  font-size: 0;
+}
+
+.loading-dots span:nth-child(1) {
+  animation-delay: -0.32s;
+}
+
+.loading-dots span:nth-child(2) {
+  animation-delay: -0.16s;
+}
+
+.loading-dots span:nth-child(3) {
+  animation-delay: 0s;
+}
+
+/* Loading Bar */
+.loading-bar {
+  width: 100%;
+  height: 4px;
+  background: rgba(1, 65, 28, 0.1);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.loading-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #01411C, #006633, #01411C);
+  background-size: 200% 100%;
+  border-radius: 2px;
+  animation: progressBar 1s ease-in-out, shimmer 2s ease-in-out infinite;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 20px rgba(1, 65, 28, 0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 30px rgba(1, 65, 28, 0.4);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes progressBar {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .page-loader-container {
+    padding: 1rem;
+  }
+  
+  .logo-circle {
+    width: 60px;
+    height: 60px;
+  }
+  
+  .logo-circle i {
+    font-size: 1.5rem;
+  }
+  
+  .loading-text span {
+    font-size: 1.25rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .page-loader-overlay {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  }
+  
+  .loading-text span {
+    color: #e2e8f0;
+  }
+  
+  .loading-dots span {
+    background: #e2e8f0;
+  }
+  
+  .loading-bar {
+    background: rgba(226, 232, 240, 0.1);
+  }
+  
+  .loading-progress {
+    background: linear-gradient(90deg, #e2e8f0, #94a3b8, #e2e8f0);
+  }
+}

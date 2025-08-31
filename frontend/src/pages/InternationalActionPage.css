@@ -1,0 +1,376 @@
+/* International Action on Small Arms Page Styles */
+
+/* Base Styles */
+.international-action-page {
+  background: #f8f9fa;
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.international-action-page .hero-section {
+  height: 60vh;
+  min-height: 400px;
+  background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+  background-image: url('/src/assets/images/global-arms-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+.international-action-page .hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, rgba(44, 62, 80, 0.8), rgba(52, 152, 219, 0.9));
+}
+
+.international-action-page .hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.international-action-page .hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  line-height: 1.2;
+}
+
+.international-action-page .hero-subtitle {
+  font-size: 1.3rem;
+  opacity: 0.9;
+  line-height: 1.6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Main Content */
+.international-action-page .main-content {
+  padding: 4rem 0;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.international-action-page .content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Content Cards */
+.international-action-page .content-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.international-action-page .content-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+/* Section Headers */
+.international-action-page .section-header {
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.international-action-page .section-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: white;
+  display: inline-block;
+}
+
+/* Instruments Grid */
+.international-action-page .instruments-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.international-action-page .instrument-item {
+  text-align: center;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+}
+
+.international-action-page .instrument-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: #3498db;
+}
+
+.international-action-page .instrument-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1.5rem;
+  font-size: 1.8rem;
+  color: white;
+}
+
+.international-action-page .instrument-item h3 {
+  color: #2c3e50;
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+.international-action-page .instrument-item p {
+  color: #6c757d;
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+/* Challenges Grid */
+.international-action-page .challenges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.international-action-page .challenge-item {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #e74c3c;
+  transition: all 0.3s ease;
+}
+
+.international-action-page .challenge-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.international-action-page .challenge-item i {
+  font-size: 1.8rem;
+  color: #e74c3c;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.international-action-page .challenge-item h4 {
+  color: #2c3e50;
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.international-action-page .challenge-item p {
+  color: #6c757d;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Sidebar Styles */
+.international-action-page .sidebar-column {
+  position: relative;
+}
+
+.international-action-page .sidebar-card {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #3498db;
+  transition: all 0.3s ease;
+}
+
+.international-action-page .sidebar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.international-action-page .sidebar-card h4 {
+  color: #2c3e50;
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  position: relative;
+  padding-bottom: 0.75rem;
+}
+
+.international-action-page .sidebar-card h4:after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(90deg, #3498db, #2980b9);
+  border-radius: 2px;
+}
+
+/* Related Links */
+.international-action-page .related-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.international-action-page .related-link {
+  display: flex;
+  align-items: center;
+  color: #2c3e50;
+  text-decoration: none;
+  padding: 1rem 1.25rem;
+  border-radius: 8px;
+  background: #f8f9fa;
+  transition: all 0.3s ease;
+  border: 1px solid #e9ecef;
+  position: relative;
+  overflow: hidden;
+}
+
+.international-action-page .related-link:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #3498db, #2980b9);
+  transition: width 0.3s ease;
+}
+
+.international-action-page .related-link:hover {
+  transform: translateX(5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  color: #3498db;
+  background: white;
+}
+
+.international-action-page .related-link:hover:before {
+  width: 6px;
+}
+
+.international-action-page .related-link i {
+  margin-right: 0.75rem;
+  color: #3498db;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.international-action-page .related-link:hover i {
+  transform: translateX(3px);
+  color: #2980b9;
+}
+
+/* Contact Info */
+.international-action-page .contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  color: #2c3e50;
+}
+
+.international-action-page .contact-item i {
+  width: 30px;
+  color: #3498db;
+  font-size: 1.1rem;
+}
+
+.international-action-page .social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.international-action-page .social-links a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  transition: all 0.3s ease;
+}
+
+.international-action-page .social-links a:hover {
+  background: #3498db;
+  color: white;
+  transform: translateY(-3px);
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .international-action-page .content-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .international-action-page .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .international-action-page .hero-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .international-action-page .hero-title {
+    font-size: 2.2rem;
+  }
+  
+  .international-action-page .content-card {
+    padding: 1.5rem;
+  }
+  
+  .international-action-page .instruments-grid,
+  .international-action-page .challenges-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .international-action-page .hero-title {
+    font-size: 1.8rem;
+  }
+  
+  .international-action-page .hero-subtitle {
+    font-size: 1rem;
+  }
+  
+  .international-action-page .content-card {
+    padding: 1.25rem;
+  }
+}

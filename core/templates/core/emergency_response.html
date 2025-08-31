@@ -1,0 +1,131 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}Emergency Response; Sustainable Peace And Development Organization{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+
+    <div class="pt-lg-5 pt-4 pb-lg-5 pb-4 infotechno-section-bg-01">
+        <!--====================  testimonial section ====================-->
+        
+        <!--====================  End of testimonial section  ====================-->
+        <div class="our-experience-wrapper">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        {% if page_content %}
+                            <p class="dec-text">
+                                {{ page_content.introduction_text|safe }}
+                            </p>
+                        {% endif %}
+                    </div>
+                    <div class="mt-4 mb-4">
+                        <hr />
+                    </div>
+                    <div class="col-lg-12">
+                        <div class="col-12 mb-5">
+                            <div class="bg-white shadow p-lg-5 p-4 mt-4 mb-4 rounded">
+                            {% if page_content %}
+                                <p>
+                                    {{ page_content.detailed_description|safe }}
+                                </p>
+                                <ul class="list-style-one">
+                                    {% for crisis in page_content.get_crisis_list %}
+                                        <li>{{ crisis }}</li>
+                                    {% endfor %}
+                                </ul>
+                            {% endif %}
+                            </div>
+
+                        </div>
+                        {% if page_content %}
+                            <div class="h1-title position-relative wow fadeInLeft mb-4">
+                                <h6 class="section-sub-title text-success mb-10 d-inline-block pe-3" style="background:#e1ebef">
+                                    <span>
+                                        {{ page_content.projects_section_title }}
+                                    </span>
+                                </h6>
+                            </div>
+                        {% endif %}
+                        <div class="row">
+                            {% for project in projects %}
+                                <div class="col-lg-4 col-md-6 mt-30 wow fadeInUp" data-wow-duration="0.5s" data-wow-delay=".3s">
+                                    <a href="{{ project.get_link_url }}" class="box-large-image__wrap">
+                                        <div class="box-large-image__box">
+                                            <div class="box-large-image__midea">
+                                                <div class="images-midea responsive-images75">
+                                                    {% if project.image %}
+                                                        <img src="{{ project.image.url }}" class="img-fluid" alt="{{ project.alt_text }}">
+                                                    {% endif %}
+                                                    <div class="heading-wrap">
+                                                        <h5 class="heading">{{ project.title }}</h5>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </div>
+                            {% endfor %}
+                        </div>
+
+
+                    </div>
+                 
+                </div>
+               
+
+
+            </div>
+        </div>
+
+        <!--===========  feature-large-images-wrapper  Start =============-->
+        <!--===========  feature-large-images-wrapper  End =============-->
+
+
+    </div>
+ 
+</div>
+
+
+
+<section class=" footer-number pt-2 pb-2" style="background:#054d2f">
+    <div class="container">
+        <div class="row">
+        <div class="col-md-4">
+            
+        </div>
+            <div class="col-md-8">
+                <a href="tel:+923005311671" class="info-link me-4 float-start">
+                    <i  class="info-icon fa fa-phone"></i>
+                    <span  class="info-text"><strong>+92-51-2293658-9</strong></span>
+                </a>
+
+              
+
+                    <a  href="#" class="font-medium d-lg-inline-block  float-start"><i class="fa-solid fa-envelope"></i> info@spado.org.pk</a>
+                <ul class="list ht-social-networks d-xl-inline-block d-none solid-rounded-icon ps-sm-3 float-start">
+
+                    <li class="item">
+                        <a href="https://twitter.com" target="_blank" aria-label="Twitter" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-twitter link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://facebook.com" target="_blank" aria-label="Facebook" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-facebook-f link-icon"></i>
+                        </a>
+                    </li>
+                    <li class="item">
+                        <a href="https://instagram.com" target="_blank" aria-label="Instagram" class="social-link hint--bounce hint--top hint--primary">
+                            <i class="fab fa-instagram link-icon"></i>
+                        </a>
+                    </li>
+
+                </ul>
+               
+            </div>
+        </div>
+                        </div>
+{% endblock %}

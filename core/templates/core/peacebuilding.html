@@ -1,0 +1,67 @@
+{% extends 'core/base.html' %}
+{% load static %}
+
+{% block title %}SPADO; Sustainable Peace And Development Organization{% endblock %}
+
+{% block content %}
+<div class="site-wrapper-reveal">
+    {% include 'core/includes/hero_section.html' %}
+    <div class="pt-lg-5 pt-4 pb-lg-5 pb-4 infotechno-section-bg-01">
+        <!--====================  testimonial section ====================-->
+        
+        <!--====================  End of testimonial section  ====================-->
+        <div class="our-experience-wrapper">
+            <div class="container">
+                <div class="col-12 mb-5">
+                    <p>
+                        {{ page_content.introduction_text|default:"Sustainable Peace and Development Organization (SPADO) is a peace oriented civil society organization contributing towards a culture of peace and non-violence since its inception in 2002. For more than 13 years the organization has worked at grass roots as well as policy levels to promote peace, trust and stability not only in Pakistan but also at the regional level. During peacebuilding interventions SPADO has worked closely with local communities, youth, civil society organizations, media, religious and political leaders and government authorities. Below are the details of some of our recent peacebuilding projects and programs." }}
+                    </p>
+                </div>
+              
+                <div class="row align-items-center">
+                   
+                    <div class="col-12">
+                        <div class="h1-title position-relative wow fadeInLeft">
+                            <h6 class="section-sub-title text-success mb-10 d-inline-block pe-3" style="background:#eff6fa">
+                                <span class="">
+                                    {{ page_content.section_title|default:"Peacebuilding Projects" }}
+                                </span>
+                            </h6>
+                        </div>
+                    </div>
+                    <div class="row g-4">
+                        {% for project in projects %}
+                        <div class="col-lg-4 col-md-6 mt-30 wow fadeInUp" data-wow-duration="{{ project.aos_duration }}" data-wow-delay="{{ project.aos_delay }}">
+                            {% if project.link_type == 'none' %}
+                                <div class="box-large-image__wrap">
+                            {% else %}
+                                <a href="{{ project.get_link_url }}" class="box-large-image__wrap" {% if project.link_type == 'external' %}target="_blank" rel="noopener noreferrer"{% endif %}>
+                            {% endif %}
+                                <div class="box-large-image__box">
+                                    <div class="box-large-image__midea">
+                                        <div class="images-midea responsive-images75">
+                                            <img src="{{ project.image.url }}" class="img-fluid" alt="{{ project.alt_text }}">
+                                            <div class="heading-wrap">
+                                                <h5 class="heading">{{ project.title }}</h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            {% if project.link_type == 'none' %}
+                                </div>
+                            {% else %}
+                                </a>
+                            {% endif %}
+                        </div>
+                        {% empty %}
+                        <div class="col-12">
+                            <p class="text-center">No peacebuilding projects available at the moment.</p>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
